@@ -19,7 +19,7 @@
 		"floating-vue": "^5.2.2",
 		"pinia": "^2.0.26",
 		"vue": "^3.5.46",
-		"vue-i18n": "^9.14.5",
+		"vue-i18n": "^11.4.14",
 		"vue-router": "^4.1.6"
 	},
 	"devDependencies": {
